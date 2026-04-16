@@ -6,7 +6,7 @@ Arc looks EVM-compatible on the surface but has critical differences — USDC as
 
 ## What's included
 
-- **skill.md** — Full Arc development reference: network params, USDC decimal trap, EVM differences, footgun list, golden paths for Foundry, viem, ethers, and browser wallet integration
+- **SKILL.md** — Full Arc development reference: network params, USDC decimal trap, EVM differences, footgun list, golden paths for Foundry, viem, ethers, and browser wallet integration
 - **references/circle-sdk.md** — Circle managed wallets, Gas Station, pre-audited contract templates
 - **references/ethers-v6.md** — Ethers v6 client setup for Arc Testnet
 - **references/hardhat.md** — Hardhat config (Foundry is the recommended path)

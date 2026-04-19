@@ -28,6 +28,21 @@ cp -r arc-builder ~/.claude/skills/arc-builder
 
 Restart Claude Code after installing. Skills are loaded at session startup.
 
+### Option 3: Upload to claude.ai
+
+For users on Free, Pro, or Max plans:
+
+1. Go to [claude.ai/customize/skills](https://claude.ai/customize/skills) or click **Customize → Skills** in the left sidebar
+2. Click the **"+"** button, then **"+ Create skill"**
+3. Drag and drop `SKILL.md` (or download this repo as a `.zip` and upload that)
+4. The skill appears in your Personal skills list, enabled by default
+5. Toggle it on/off anytime — Claude will automatically use it when relevant
+
+**Requirements:**
+- "Code execution and file creation" must be enabled in settings
+- Custom skills are private to your account unless explicitly shared
+- The skill description in YAML frontmatter determines when Claude activates it
+
 ## Verify
 
 Start a new Claude Code session and ask:
